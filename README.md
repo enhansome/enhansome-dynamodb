@@ -48,7 +48,7 @@ Rick's talks:
 
 ## Written resources
 
-* [DynamoDB Examples](https://github.com/aws-samples/aws-dynamodb-examples) ⭐ 606 | 🐛 25 | 🌐 TypeScript | 📅 2026-11-28 - An Amazon Web Services and DynamoDB community lead repository containing code and examples for developing with and using Amazon DynamoDB.
+* [DynamoDB Examples](https://github.com/aws-samples/aws-dynamodb-examples) ⭐ 606 | 🐛 29 | 🌐 TypeScript | 📅 2026-11-28 - An Amazon Web Services and DynamoDB community lead repository containing code and examples for developing with and using Amazon DynamoDB.
 * [DynamoDB Document client cheatsheet](https://github.com/dabit3/dynamodb-documentclient-cheat-sheet) ⭐ 452 | 🐛 1 | 📅 2021-12-24 - From the prolific [Nader Dabit](https://twitter.com/dabit3), this is a handy cheatsheet for using DynamoDB in JavaScript applications.
 * [Amazon DynamoDB Design Patterns](https://github.com/aws-samples/amazon-dynamodb-design-patterns) ⭐ 250 | 🐛 1 | 📅 2020-12-30 - This repo contains sample data models and source code to demonstrate design patterns for Amazon DynamoDB.
 * [DynamoDB Best Practices Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html) - From the AWS documentation, a list of best practices and examples for modeling with DynamoDB.
@@ -62,19 +62,19 @@ Rick's talks:
 
 ## Tools
 
-* [Alternator](https://github.com/scylladb/scylla/blob/master/docs/alternator/alternator.md) ⭐ 15,847 | 🐛 2,838 | 🌐 C++ | 📅 2026-11-28 - a Scylla feature adding compatibility with Amazon DynamoDB. It can be used [locally with Docker](https://hub.docker.com/r/scylladb/scylla/) or in production.
+* [Alternator](https://github.com/scylladb/scylla/blob/master/docs/alternator/alternator.md) ⭐ 15,854 | 🐛 2,809 | 🌐 C++ | 📅 2026-11-28 - a Scylla feature adding compatibility with Amazon DynamoDB. It can be used [locally with Docker](https://hub.docker.com/r/scylladb/scylla/) or in production.
 * [Dynamoose](https://github.com/dynamoose/dynamoose/) ⭐ 2,247 | 🐛 209 | 🌐 JavaScript | 📅 2026-11-26 - An open source modeling tool for Node.js projects, inspired by Mongoose.
 * [DynamoDB Toolbox](https://github.com/jeremydaly/dynamodb-toolbox) ⭐ 1,999 | 🐛 26 | 🌐 TypeScript | 📅 2026-11-21 - An open source project from Jeremy Daly that provides a number of helpful utilities for working with single-table designs in JavaScript. Unofficial winner of the 2019 Best Logo in Open Source award.
 * [ElectroDB](https://github.com/tywalch/electrodb) ⭐ 1,180 | 🐛 112 | 🌐 TypeScript | 📅 2026-08-09 - A DynamoDB library to ease the use of having multiple entities and complex hierarchical relationships in a single DynamoDB table.
 * [DynamoDB OneTable](https://github.com/sensedeep/dynamodb-onetable) ⚠️ Archived - DynamoDB library that makes single table designs using Node.js much easier via a high-level type-safe API.
 * [TypeDORM](https://github.com/typedorm/typedorm) ⭐ 515 | 🐛 74 | 🌐 TypeScript | 📅 2025-10-03 - Strongly typed object relational mapper built with single-table-design in mind, and inspired by TypeORM.
-* [typesafe-dynamodb](https://github.com/sam-goodwin/typesafe-dynamodb) ⭐ 219 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-28 - Provides type safety and editor type hints to the `getItem`, `putItem`, `deleteItem` and `query` API (SDK v2) calls which understand the structure of data in your table.
+* [typesafe-dynamodb](https://github.com/sam-goodwin/typesafe-dynamodb) ⭐ 219 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - Provides type safety and editor type hints to the `getItem`, `putItem`, `deleteItem` and `query` API (SDK v2) calls which understand the structure of data in your table.
 * [dynamodb-shell](https://github.com/awslabs/dynamodb-shell) ⭐ 167 | 🐛 0 | 🌐 C++ | 📅 2026-11-27 - A simple CLI for DynamoDB modeled on isql and the MySQL CLIs. a simple CLI for DynamoDB modeled on isql, and the MySQL CLIs.
 * [Dynoexpr](https://github.com/tuplo/dynoexpr) ⭐ 128 | 🐛 2 | 🌐 TypeScript | 📅 2024-06-14 - TypeScript/JavaScript expression builder library which immensely simplifies the DynamoDB.DocumentClient syntax.
 * [LucidDynamodb](https://github.com/dineshsonachalam/lucid-dynamodb) ⭐ 110 | 🐛 18 | 🌐 Python | 📅 2026-02-10 - A minimalistic wrapper to AWS DynamoDB.
 * [dynaglue](https://github.com/chris-armstrong/dynaglue) ⭐ 79 | 🐛 1 | 🌐 TypeScript | 📅 2025-12-02 - TypeScript library for easily querying and updating against multi-collection/single-table designs.
 * [Dynamode](https://github.com/blazejkustra/dynamode) ⭐ 75 | 🐛 1 | 🌐 TypeScript | 📅 2025-10-21 - An open-source strongly typed modeling tool for TypeScript projects.
-* [Dynamo-ts](https://github.com/hexlabsio/dynamo-ts) ⭐ 55 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-09 - DynamoDB + TypeScript made simple - An easier way to interact with DynamoDB using TypeScript.
+* [Dynamo-ts](https://github.com/hexlabsio/dynamo-ts) ⭐ 55 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-28 - DynamoDB + TypeScript made simple - An easier way to interact with DynamoDB using TypeScript.
 * [DynamoDataTransform](https://github.com/jitsecurity/dynamo-data-transform) ⭐ 53 | 🐛 5 | 🌐 JavaScript | 📅 2025-02-13 - Dynamo Data Transform is an easy to use data transformation tool for DynamoDB.
 * [DynamoDB CSV utility](https://github.com/danishi/dynamodb-csv) ⭐ 23 | 🐛 11 | 🌐 Python | 📅 2025-08-23 - A utility that allows CSV import / export to DynamoDB on the command line.
 * [DynamoDB Read Stream](https://github.com/AlexHladin/dynamodb-read-stream) ⚠️ Archived - An open-source tool for reading data chunk by chunk. This tool is created for handling DynamoDB limitation for one response (1 MB).
@@ -100,4 +100,4 @@ Rick's talks:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
