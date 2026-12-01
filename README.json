@@ -15,11 +15,11 @@
             "id": 10974214,
             "language": "TypeScript",
             "license": "MIT-0",
-            "last_commit": "2026-11-28T00:10:11Z",
+            "last_commit": "2026-11-30T21:27:19Z",
             "open_issues": 30,
             "owner": "aws-samples",
             "repo": "aws-dynamodb-examples",
-            "stars": 606,
+            "stars": 608,
             "topics": []
           },
           "first_seen": "2026-08-28T05:28:54.060Z"
@@ -92,11 +92,11 @@
             "id": 28449431,
             "language": "C++",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-29T22:42:40Z",
-            "open_issues": 2815,
+            "last_commit": "2026-12-01T08:55:09Z",
+            "open_issues": 2834,
             "owner": "scylladb",
             "repo": "scylladb",
-            "stars": 15857,
+            "stars": 15860,
             "topics": [
               "c-plus-plus",
               "cassandra",
@@ -266,7 +266,7 @@
             "id": 455502135,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T00:31:58Z",
+            "last_commit": "2026-12-01T00:41:25Z",
             "open_issues": 2,
             "owner": "sam-goodwin",
             "repo": "typesafe-dynamodb",
@@ -605,7 +605,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T02:45:50.012Z",
+    "last_updated": "2026-12-01T09:58:59.785Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of resources for learning about modeling, operating, and using Amazon DynamoDB",
