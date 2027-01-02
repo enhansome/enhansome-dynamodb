@@ -1,8 +1,8 @@
+# Awesome DynamoDB with stars
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/6509926/70553550-f033b980-1b40-11ea-9192-759b3b1053b3.png">
 </p>
-
-# Awesome DynamoDB with stars
 
 A handy list of resources for getting up to speed on modeling, operating, and using [Amazon DynamoDB](https://aws.amazon.com/dynamodb/).
 
@@ -48,8 +48,8 @@ Rick's talks:
 
 ## Written resources
 
-* [DynamoDB Examples](https://github.com/aws-samples/aws-dynamodb-examples) ⭐ 608 | 🐛 30 | 🌐 TypeScript | 📅 2026-11-30 - An Amazon Web Services and DynamoDB community lead repository containing code and examples for developing with and using Amazon DynamoDB.
-* [DynamoDB Document client cheatsheet](https://github.com/dabit3/dynamodb-documentclient-cheat-sheet) ⭐ 452 | 🐛 1 | 📅 2021-12-24 - From the prolific [Nader Dabit](https://twitter.com/dabit3), this is a handy cheatsheet for using DynamoDB in JavaScript applications.
+* [DynamoDB Examples](https://github.com/aws-samples/aws-dynamodb-examples) ⭐ 610 | 🐛 32 | 🌐 TypeScript | 📅 2026-11-30 - An Amazon Web Services and DynamoDB community lead repository containing code and examples for developing with and using Amazon DynamoDB.
+* [DynamoDB Document client cheatsheet](https://github.com/dabit3/dynamodb-documentclient-cheat-sheet) ⭐ 451 | 🐛 1 | 📅 2021-12-24 - From the prolific [Nader Dabit](https://twitter.com/dabit3), this is a handy cheatsheet for using DynamoDB in JavaScript applications.
 * [Amazon DynamoDB Design Patterns](https://github.com/aws-samples/amazon-dynamodb-design-patterns) ⭐ 250 | 🐛 1 | 📅 2020-12-30 - This repo contains sample data models and source code to demonstrate design patterns for Amazon DynamoDB.
 * [DynamoDB Best Practices Guide](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/best-practices.html) - From the AWS documentation, a list of best practices and examples for modeling with DynamoDB.
 * [DynamoDB Guide](https://www.dynamodbguide.com/) - A basic walkthrough to DynamoDB concepts, API actions, and mechanics, with some data modeling examples.
@@ -62,14 +62,15 @@ Rick's talks:
 
 ## Tools
 
-* [Alternator](https://github.com/scylladb/scylla/blob/master/docs/alternator/alternator.md) ⭐ 15,863 | 🐛 2,844 | 🌐 C++ | 📅 2026-12-02 - a Scylla feature adding compatibility with Amazon DynamoDB. It can be used [locally with Docker](https://hub.docker.com/r/scylladb/scylla/) or in production.
-* [Dynamoose](https://github.com/dynamoose/dynamoose/) ⭐ 2,247 | 🐛 214 | 🌐 JavaScript | 📅 2026-12-02 - An open source modeling tool for Node.js projects, inspired by Mongoose.
-* [DynamoDB Toolbox](https://github.com/jeremydaly/dynamodb-toolbox) ⭐ 1,999 | 🐛 27 | 🌐 TypeScript | 📅 2026-12-02 - An open source project from Jeremy Daly that provides a number of helpful utilities for working with single-table designs in JavaScript. Unofficial winner of the 2019 Best Logo in Open Source award.
-* [ElectroDB](https://github.com/tywalch/electrodb) ⭐ 1,180 | 🐛 114 | 🌐 TypeScript | 📅 2026-08-09 - A DynamoDB library to ease the use of having multiple entities and complex hierarchical relationships in a single DynamoDB table.
+* [Alternator](https://github.com/scylladb/scylla/blob/master/docs/alternator/alternator.md) ⭐ 15,925 | 🐛 3,050 | 🌐 C++ | 📅 2027-01-02 - a Scylla feature adding compatibility with Amazon DynamoDB. It can be used [locally with Docker](https://hub.docker.com/r/scylladb/scylla/) or in production.
+* [Tabularis](https://github.com/TabularisDB/tabularis) ⭐ 5,884 | 🐛 135 | 🌐 TypeScript | 📅 2027-01-01 - Open-source database client with a DynamoDB plugin for browsing tables, running PartiQL queries, and editing items.
+* [Dynamoose](https://github.com/dynamoose/dynamoose/) ⭐ 2,247 | 🐛 225 | 🌐 JavaScript | 📅 2026-12-31 - An open source modeling tool for Node.js projects, inspired by Mongoose.
+* [DynamoDB Toolbox](https://github.com/jeremydaly/dynamodb-toolbox) ⭐ 1,997 | 🐛 26 | 🌐 TypeScript | 📅 2026-12-31 - An open source project from Jeremy Daly that provides a number of helpful utilities for working with single-table designs in JavaScript. Unofficial winner of the 2019 Best Logo in Open Source award.
+* [ElectroDB](https://github.com/tywalch/electrodb) ⭐ 1,179 | 🐛 118 | 🌐 TypeScript | 📅 2026-12-31 - A DynamoDB library to ease the use of having multiple entities and complex hierarchical relationships in a single DynamoDB table.
 * [DynamoDB OneTable](https://github.com/sensedeep/dynamodb-onetable) ⚠️ Archived - DynamoDB library that makes single table designs using Node.js much easier via a high-level type-safe API.
-* [TypeDORM](https://github.com/typedorm/typedorm) ⭐ 515 | 🐛 74 | 🌐 TypeScript | 📅 2025-10-03 - Strongly typed object relational mapper built with single-table-design in mind, and inspired by TypeORM.
-* [typesafe-dynamodb](https://github.com/sam-goodwin/typesafe-dynamodb) ⭐ 219 | 🐛 2 | 🌐 TypeScript | 📅 2026-12-02 - Provides type safety and editor type hints to the `getItem`, `putItem`, `deleteItem` and `query` API (SDK v2) calls which understand the structure of data in your table.
-* [dynamodb-shell](https://github.com/awslabs/dynamodb-shell) ⭐ 167 | 🐛 0 | 🌐 C++ | 📅 2026-11-27 - A simple CLI for DynamoDB modeled on isql and the MySQL CLIs. a simple CLI for DynamoDB modeled on isql, and the MySQL CLIs.
+* [TypeDORM](https://github.com/typedorm/typedorm) ⭐ 515 | 🐛 75 | 🌐 TypeScript | 📅 2025-10-03 - Strongly typed object relational mapper built with single-table-design in mind, and inspired by TypeORM.
+* [typesafe-dynamodb](https://github.com/sam-goodwin/typesafe-dynamodb) ⭐ 219 | 🐛 2 | 🌐 TypeScript | 📅 2027-01-02 - Provides type safety and editor type hints to the `getItem`, `putItem`, `deleteItem` and `query` API (SDK v2) calls which understand the structure of data in your table.
+* [dynamodb-shell](https://github.com/awslabs/dynamodb-shell) ⭐ 167 | 🐛 0 | 🌐 C++ | 📅 2026-12-14 - A simple CLI for DynamoDB modeled on isql and the MySQL CLIs. a simple CLI for DynamoDB modeled on isql, and the MySQL CLIs.
 * [Dynoexpr](https://github.com/tuplo/dynoexpr) ⭐ 128 | 🐛 2 | 🌐 TypeScript | 📅 2024-06-14 - TypeScript/JavaScript expression builder library which immensely simplifies the DynamoDB.DocumentClient syntax.
 * [LucidDynamodb](https://github.com/dineshsonachalam/lucid-dynamodb) ⭐ 110 | 🐛 18 | 🌐 Python | 📅 2026-02-10 - A minimalistic wrapper to AWS DynamoDB.
 * [dynaglue](https://github.com/chris-armstrong/dynaglue) ⭐ 79 | 🐛 1 | 🌐 TypeScript | 📅 2025-12-02 - TypeScript library for easily querying and updating against multi-collection/single-table designs.
@@ -81,7 +82,12 @@ Rick's talks:
 * [dynq](https://github.com/benward2301/dynq) ⭐ 10 | 🐛 0 | 🌐 Kotlin | 📅 2026-02-03 - An analytic query and data processing CLI tool for DynamoDB that uses jq filters to target, transform, and aggregate items, with automatic pagination, table segmentation, and index expansion.
 * [DynamoSharp](https://github.com/ChrixApp/DynamoSharp) ⭐ 6 | 🐛 0 | 🌐 C# | 📅 2026-10-05 - An ORM for C# with a focus on single-table design.
 * [dynamodb-size](https://github.com/chris-armstrong/dynamodb-size-js) ⭐ 5 | 🐛 1 | 🌐 JavaScript | 📅 2025-11-17 - JavaScript library for estimating the size of DynamoDB objects.
-* [Dynamo Mapper](https://github.com/autonomouslogic/dynamo-mapper) ⭐ 3 | 🐛 3 | 🌐 Java | 📅 2026-11-03 - A simple mapper for converting to and from DynamoDB AttributeValues and Java POJOs using Jackson.
+* [Dynamo Mapper](https://github.com/autonomouslogic/dynamo-mapper) ⭐ 3 | 🐛 3 | 🌐 Java | 📅 2026-12-17 - A simple mapper for converting to and from DynamoDB AttributeValues and Java POJOs using Jackson.
+* [dynotable-orm](https://github.com/dynotable/dynamodb-orm) ⭐ 2 | 🐛 2 | 🌐 TypeScript | 📅 2027-01-01 - An MIT-licensed TypeScript ORM that uses Zod or any Standard Schema to type DynamoDB keys, updates, and queries. Includes a codemod for migrating from Dynamoose.
+* [dynamodb-partiql-parser](https://github.com/dynotable/dynamodb-partiql-parser) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-30 - A PartiQL parser and linter for DynamoDB in pure TypeScript with zero dependencies. Flags constructs DynamoDB rejects (JOIN, GROUP BY, LIMIT, and more) before you send the statement, with quick fixes where a rewrite exists.
+* [dynamodb-reserved-words](https://github.com/dynotable/dynamodb-reserved-words) ⭐ 1 | 🐛 0 | 🌐 TypeScript | 📅 2026-12-12 - The complete list of 573 DynamoDB reserved words as a zero-dependency package, with helpers to check attribute names and generate ExpressionAttributeNames aliases.
+* [DocKit](https://www.geekfun.club/products/dockit/) - Open-source cross-platform GUI client for DynamoDB. Features PartiQL editor, visual query builder, inline data editing, table management with metrics, import/export, DynamoDB Local support, and AI-assisted query generation.
+* [Beekeeper Studio](https://www.beekeeperstudio.io/db/dynamodb-client/) - A cross-platform GUI client for DynamoDB and DynamoDB Local, with PartiQL queries, table browsing, and inline editing (paid tier).
 * [Dynoport](https://www.npmjs.com/package/dynoport) - A CLI tool that allows you to easily import and export data from a specified DynamoDB table.
 * [Dynobase](https://dynobase.dev/) - Handy tool that makes it easy to view and manipulate your tables, generate application code, and more.
 * [NoSQL Workbench For Amazon DynamoDB](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/workbench.html) - A tool similar MySQL workbench that lets you model data and interact with your tables without going to the AWS console.
@@ -91,6 +97,14 @@ Rick's talks:
 * [Serverless Console](https://marketplace.visualstudio.com/items?itemName=devAdvice.serverlessconsole) - Visual Studio Code extension DynamoDB console.
 * [NoSQL Architect](https://volisoft.org/ddb.html) - A fully automated schema generator and cost optimization tool for single-table designs in DynamoDB.
 * [Dynomate](https://dynomate.io) - Cross-platform DynamoDB GUI client for desktop built with Rust and Tauri. Provides a fast multi-tab UI for browsing tables, running queries, managing items, authenticating with AWS profiles (including SSO & MFA) and more.
+* [Mongrel](https://www.visorcraft.com/dynamodb) - Desktop GUI for DynamoDB with table and index browsing, PartiQL queries with capacity insight, native item editing, and backups.
+* [SaturnSQL](https://saturnsql.com) - Browser-based collaborative SQL editor for teams, with a shared query library and scheduled exports to Google Sheets and Slack.
+* [Tablyne](https://tablyne.com) - Native desktop DynamoDB GUI/IDE (Rust + Tauri) for Mac, Windows and Linux. Spreadsheet-style item editing, visual & PartiQL query, a single-table design studio, and bulk operations with a dry-run. Free tier works against DynamoDB Local & LocalStack.
+* [DynoTable](https://dynotable.com) - Local-first DynamoDB GUI for macOS, Windows, and Linux. Run PartiQL, stage item edits, and use the SQL Workbench for joins and aggregations across DynamoDB tables and Amazon OpenSearch indexes. The AI agent supports Amazon Bedrock, Claude, and ChatGPT.
+* [DynamoDB Capacity and Item Size Calculator](https://dynobase.dev/dynamodb-capacity-and-item-size-calculator/) - Free tool that measures an item's size against the 400 KB limit, shows which attributes take the bytes, and converts it into read and write capacity units.
+* [DAX Pricing Calculator](https://dynobase.dev/dynamodb-dax-pricing/) - Free calculator for DynamoDB Accelerator (DAX) cluster costs by Region, node type and size, with the break-even point against uncached reads.
+* [DynamoDB Cost Calculator](https://calculator.scylladb.com/) - Open Source DynamoDB cost analyzer that helps developers understand what their workloads will actually cost.
+* [Tables by Serverless Creed](https://tables.serverlesscreed.com) - Desktop DynamoDB GUI for Mac, Windows and Linux that also builds API Gateway and AppSync APIs from your tables. Includes PartiQL, SQL joins over table snapshots, vector search, a single-table modeler, and a local MCP server where agents can only stage writes for your approval.
 
 ## Uses
 
@@ -100,4 +114,4 @@ Rick's talks:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
